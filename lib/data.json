@@ -359,43 +359,49 @@
       "available": true
     }
   ],
-  "testimonials": [
-    {
-      "id": "1",
-      "author": "Ade C.",
-      "content": "Best jollof rice in Lagos! I order from them every week. The taste is consistently amazing.",
-      "rating": 5
-    },
-    {
-      "id": "2",
-      "author": "Tunde B.",
-      "content": "Perfect for office lunch orders. Fast, reliable, and the food never disappoints.",
-      "rating": 5
-    },
-    {
-      "id": "3",
-      "author": "Zainab M.",
-      "content": "Their pastries are incredible. I get the meat pies for my kids and they love them!",
-      "rating": 5
-    }
-  ],
-  "benefitCards": [
-    {
-      "id": "1",
-      "title": "Always Fresh",
-      "description": "Prepared daily with quality ingredients"
-    },
-    {
-      "id": "2",
-      "title": "Quick Service",
-      "description": "Fast orders without compromising quality"
-    },
-    {
-      "id": "3",
-      "title": "Authentic Nigerian",
-      "description": "Genuine flavors you know and love"
-    }
-  ],
+  "homepageContent": {
+    "heroTitle": "Tastefully Freshh",
+    "heroSubtitle": "Freshly made meals, pastries and bread",
+    "trustMessage": "Nigerian favourites served daily. Great for everyday meals, snacks and quick orders.",
+    "featuredProductIds": ["jollof-rice", "fried-rice", "family-loaf"],
+    "testimonials": [
+      {
+        "id": "1",
+        "author": "Ade C.",
+        "content": "Best jollof rice in Lagos! I order from them every week. The taste is consistently amazing.",
+        "rating": 5
+      },
+      {
+        "id": "2",
+        "author": "Tunde B.",
+        "content": "Perfect for office lunch orders. Fast, reliable, and the food never disappoints.",
+        "rating": 5
+      },
+      {
+        "id": "3",
+        "author": "Zainab M.",
+        "content": "Their pastries are incredible. I get the meat pies for my kids and they love them!",
+        "rating": 5
+      }
+    ],
+    "benefitCards": [
+      {
+        "id": "1",
+        "title": "Always Fresh",
+        "description": "Prepared daily with quality ingredients"
+      },
+      {
+        "id": "2",
+        "title": "Quick Service",
+        "description": "Fast orders without compromising quality"
+      },
+      {
+        "id": "3",
+        "title": "Authentic Nigerian",
+        "description": "Genuine flavors you know and love"
+      }
+    ]
+  },
   "offers": [
     {
       "id": "1",
