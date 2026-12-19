@@ -43,10 +43,10 @@ export default function AdminDashboardPage() {
   }
 
   return (
-    <div className="flex h-screen bg-background">
+    <div className="flex min-h-screen bg-background">
       {/* Sidebar */}
       <div
-        className={`${
+        className={`sticky top-0 h-screen shrink-0 ${
           sidebarOpen ? 'w-64' : 'w-0'
         } transition-all duration-300 bg-white border-r border-border overflow-hidden`}
       >
@@ -54,7 +54,7 @@ export default function AdminDashboardPage() {
       </div>
 
       {/* Main Content */}
-      <div className="flex-1 flex flex-col overflow-hidden">
+      <div className="min-w-0 flex-1 flex flex-col">
         {/* Top Bar */}
         <div className="bg-white border-b border-border px-6 py-4 flex items-center justify-between">
           <button
@@ -78,7 +78,7 @@ export default function AdminDashboardPage() {
         </div>
 
         {/* Dashboard Content */}
-        <div className="flex-1 overflow-auto">
+        <div className="flex-1">
           <AdminDashboard activeTab={activeTab} setActiveTab={setActiveTab} />
         </div>
       </div>
