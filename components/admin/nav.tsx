@@ -37,7 +37,7 @@ export function AdminNav({ onLogout, activeTab, setActiveTab }: AdminNavProps) {
         </div>
       </div>
 
-      <nav className="flex-1 p-4 space-y-2 overflow-y-auto">
+      <nav className="flex-1 p-4 space-y-2">
         {sections.map((section) => {
           const Icon = section.icon;
           return (
